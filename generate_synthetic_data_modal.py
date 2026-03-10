@@ -4,17 +4,17 @@ from dotenv import load_dotenv
 from openai import OpenAI
 import modal
 
-# Import the Modal app
+
 import modal_app
 
-# Load OpenAI locally
+
 load_dotenv()
 client = OpenAI()
 
 texts = [
     # Core slang
     "skibidi",
-    "DHAETS KAYNAH KREY ZIY BROW",
+    "syke",
     "gyatt",
     "fanum tax",
     "delulu",
@@ -63,7 +63,6 @@ def main():
     os.makedirs("audio", exist_ok=True)
     database = []
 
-    # 🔥 THIS IS THE KEY LINE
     with modal_app.app.run():
 
         for i, text in enumerate(texts, start=1):
