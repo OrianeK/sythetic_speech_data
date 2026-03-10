@@ -14,7 +14,8 @@ client = OpenAI()
 texts = [
     # Core slang
     "skibidi",
-    "syke",
+    "Hello World",
+    "Océane",
     "gyatt",
     "fanum tax",
     "delulu",

@@ -6,105 +6,111 @@
     "rating": ""
   },
   {
-    "text": "syke",
-    "ipa": "/sajk/",
+    "text": "Hello World",
+    "ipa": "/h\u0259\u02c8lo\u028a w\u025crld/",
     "audio": "audio/2.wav",
+    "rating": ""
+  },
+  {
+    "text": "Oc\u00e9ane",
+    "ipa": "/o.se.an/",
+    "audio": "audio/3.wav",
     "rating": ""
   },
   {
     "text": "gyatt",
     "ipa": "/\u0261j\u00e6t/",
-    "audio": "audio/3.wav",
+    "audio": "audio/4.wav",
     "rating": ""
   },
   {
     "text": "fanum tax",
     "ipa": "/f\u00e6n\u028am t\u00e6ks/",
-    "audio": "audio/4.wav",
+    "audio": "audio/5.wav",
     "rating": ""
   },
   {
     "text": "delulu",
     "ipa": "/d\u026a\u02c8lu\u02d0lu/",
-    "audio": "audio/5.wav",
+    "audio": "audio/6.wav",
     "rating": ""
   },
   {
     "text": "sigma male",
     "ipa": "/s\u026a\u0261m\u0259 me\u026al/",
-    "audio": "audio/6.wav",
+    "audio": "audio/7.wav",
     "rating": ""
   },
   {
     "text": "no cap",
-    "ipa": "/n\u0259 k\u00e6p/",
-    "audio": "audio/7.wav",
+    "ipa": "/n\u0259\u028a k\u00e6p/",
+    "audio": "audio/8.wav",
     "rating": ""
   },
   {
     "text": "mid",
     "ipa": "/m\u026ad/",
-    "audio": "audio/8.wav",
+    "audio": "audio/9.wav",
     "rating": ""
   },
   {
     "text": "sus",
     "ipa": "/s\u028cs/",
-    "audio": "audio/9.wav",
+    "audio": "audio/10.wav",
     "rating": ""
   },
   {
     "text": "bussin",
     "ipa": "/b\u028cs\u026an/",
-    "audio": "audio/10.wav",
+    "audio": "audio/11.wav",
     "rating": ""
   },
   {
     "text": "hyper",
-    "ipa": "/h\u0251\u026ap\u0259r/",
-    "audio": "audio/11.wav",
+    "ipa": "/\u02c8ha\u026ap\u0259r/",
+    "audio": "audio/12.wav",
     "rating": ""
   },
   {
     "text": "charisma",
     "ipa": "/k\u0259\u02c8r\u026az.m\u0259/",
-    "audio": "audio/12.wav",
+    "audio": "audio/13.wav",
     "rating": ""
   },
   {
     "text": "algorithm",
     "ipa": "/\u02c8\u00e6l\u0261\u0259\u02ccr\u026a\u00f0\u0259m/",
-    "audio": "audio/13.wav",
+    "audio": "audio/14.wav",
     "rating": ""
   },
   {
     "text": "aesthetic",
     "ipa": "/ i\u02d0s\u02c8\u03b8\u025bt\u026ak /",
-    "audio": "audio/14.wav",
+    "audio": "audio/15.wav",
     "rating": ""
   },
   {
     "text": "TikTok",
     "ipa": "/t\u026ak t\u0252k/",
-    "audio": "audio/15.wav",
+    "audio": "audio/16.wav",
     "rating": ""
   },
   {
     "text": "Ohio final boss",
     "ipa": "/o\u028a\u02c8ha\u026a.o\u028a \u02c8fa\u026a.n\u0259l b\u0254s/",
-    "audio": "audio/16.wav",
+    "audio": "audio/17.wav",
     "rating": ""
   },
   {
     "text": "grimace shake",
     "ipa": "/\u02c8\u0261r\u026am\u0259s \u0283e\u026ak/",
-    "audio": "audio/17.wav",
+    "audio": "audio/18.wav",
     "rating": ""
   },
   {
     "text": "NPC behavior",
     "ipa": "/ \u025bn pi si b\u026a\u02c8he\u026avj\u0259r /",
-    "audio": "audio/18.wav",
+    "audio": "audio/19.wav",
     "rating": ""
   }
 ]

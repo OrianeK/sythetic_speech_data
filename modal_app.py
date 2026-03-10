@@ -16,7 +16,7 @@ image = (
 def generate_speech(text: str):
     ELEVENLABS_API_KEY = os.environ["ELEVENLABS_API_KEY"]
 
-    VOICE_ID = "l4Coq6695JDX9xtLqXDE"
+    VOICE_ID = "PoPHDFYHijTq7YiSCwE3"
 
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}"
 
